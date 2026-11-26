@@ -1,0 +1,23 @@
+#!/Users/USER/dev/PARC2026_pre/venv/bin/python
+import fcntl, os, sys, time, subprocess
+args = sys.argv[1:]; wait = None; unlock = False
+while args and args[0].startswith('-'):
+    o = args.pop(0)
+    if o == '-w': wait = float(args.pop(0)) / float(os.environ.get('FAKE_TIME_SCALE', '1'))
+    elif o == '-u': unlock = True
+    elif o in ('-x', '-e'): pass
+    else: sys.exit(f"flock shim: unknown option {o}")
+target = args.pop(0)
+if target.isdigit():
+    fd = int(target)
+    if unlock: fcntl.flock(fd, fcntl.LOCK_UN); sys.exit(0)
+else:
+    fd = os.open(target, os.O_RDWR | os.O_CREAT, 0o644)
+t0 = time.time()
+while True:
+    try: fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB); break
+    except BlockingIOError:
+        if wait is not None and time.time() - t0 >= wait: sys.exit(1)
+        time.sleep(0.05)
+if not target.isdigit(): sys.exit(subprocess.call(args))
+sys.exit(0)

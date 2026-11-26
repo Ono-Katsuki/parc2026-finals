@@ -1,0 +1,182 @@
+{
+ "F_KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet",
+  "language": "open the top drawer of the cabinet",
+  "preds": [
+   [
+    "Close",
+    "wooden_cabinet_1_top_region"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet",
+  "language": "close the bottom drawer of the cabinet",
+  "preds": [
+   [
+    "Open",
+    "wooden_cabinet_1_bottom_region"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet",
+  "language": "close the top drawer of the cabinet",
+  "preds": [
+   [
+    "Open",
+    "wooden_cabinet_1_top_region"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE2_open_the_top_drawer_of_the_cabinet": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE2_open_the_top_drawer_of_the_cabinet",
+  "language": "close the top drawer of the cabinet",
+  "preds": [
+   [
+    "Open",
+    "wooden_cabinet_1_top_region"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE3_turn_on_the_stove": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE3_turn_on_the_stove",
+  "language": "turn off the stove",
+  "preds": [
+   [
+    "Turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet",
+  "language": "open the bottom drawer of the cabinet",
+  "preds": [
+   [
+    "Close",
+    "white_cabinet_1_bottom_region"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet_and_open_the_top_drawer": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet_and_open_the_top_drawer",
+  "language": "open the bottom drawer of the cabinet and close the top drawer",
+  "preds": [
+   [
+    "Close",
+    "white_cabinet_1_bottom_region"
+   ],
+   [
+    "Open",
+    "white_cabinet_1_top_region"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE5_close_the_top_drawer_of_the_cabinet": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE5_close_the_top_drawer_of_the_cabinet",
+  "language": "open the top drawer of the cabinet",
+  "preds": [
+   [
+    "Close",
+    "white_cabinet_1_top_region"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE6_close_the_microwave": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE6_close_the_microwave",
+  "language": "open the microwave",
+  "preds": [
+   [
+    "Close",
+    "microwave_1"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE7_open_the_microwave": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE7_open_the_microwave",
+  "language": "close the microwave",
+  "preds": [
+   [
+    "Open",
+    "microwave_1"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE8_turn_off_the_stove": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE8_turn_off_the_stove",
+  "language": "turn on the stove",
+  "preds": [
+   [
+    "Turnoff",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "F_KITCHEN_SCENE9_turn_on_the_stove": {
+  "mechanism": "F_fixture_only",
+  "source": "KITCHEN_SCENE9_turn_on_the_stove",
+  "language": "turn off the stove",
+  "preds": [
+   [
+    "Turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "G_KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it": {
+  "mechanism": "G_fixture_and_place",
+  "source": "KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it",
+  "language": "take the black bowl off the top of the cabinet and put it back on the table behind the chocolate pudding and open the top drawer of the cabinet",
+  "preds": [
+   [
+    "Close",
+    "wooden_cabinet_1_top_region"
+   ]
+  ]
+ },
+ "G_KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": {
+  "mechanism": "G_fixture_and_place",
+  "source": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+  "language": "take the moka pot off the stove and place it on the table to the right of the chefmate 8 frypan and turn off the stove",
+  "preds": [
+   [
+    "Turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "G_KITCHEN_SCENE3_turn_on_the_stove_and_put_the_frying_pan_on_it": {
+  "mechanism": "G_fixture_and_place",
+  "source": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_frying_pan_on_it",
+  "language": "take the frying pan off the stove and put it back on the table and turn off the stove",
+  "preds": [
+   [
+    "Turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "G_KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it": {
+  "mechanism": "G_fixture_and_place",
+  "source": "KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it",
+  "language": "take the frying pan off the stove and put it back on the table and turn off the stove",
+  "preds": [
+   [
+    "Turnon",
+    "flat_stove_1"
+   ]
+  ]
+ }
+}

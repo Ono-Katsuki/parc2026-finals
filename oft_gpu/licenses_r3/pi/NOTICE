@@ -1,0 +1,10 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at gemma.ai/resources/terms
+
+This package contains Model Derivatives of Gemma (PaliGemma):
+- model_weights/policy: weights that we modified by fine-tuning lerobot/pi05_libero_finetuned_v044
+  (which derives from google/paligemma-3b-pt-224). These files are modified and are not the original distribution.
+- model_weights/hf_cache: unmodified tokenizer files of google/paligemma-3b-pt-224.
+
+Use and further distribution of these files are subject to the use restrictions in Section 3.2 of the
+Gemma Terms of Use (Gemma Prohibited Use Policy, gemma.ai/resources/prohibited_use_policy).
+A copy of the Gemma Terms of Use is included as GEMMA_TERMS_OF_USE.md.

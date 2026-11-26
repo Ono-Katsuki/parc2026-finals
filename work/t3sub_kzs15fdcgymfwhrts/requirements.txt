@@ -1,0 +1,14 @@
+# ポリシーサーバーの依存(必須、削除しないでください)
+fastapi>=0.68
+uvicorn>=0.15
+msgpack>=1.0
+numpy>=1.19
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.5.4
+tokenizers==0.22.2
+safetensors==0.8.0
+accelerate==1.14.0
+huggingface_hub==1.26.0
+scipy
+pillow

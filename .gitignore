@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv*/
+venv/
+LIBERO/
+LIBERO-plus/
+results/
+model_weights/*.pt
+*.safetensors
+*.npz
+MUJOCO_LOG.TXT

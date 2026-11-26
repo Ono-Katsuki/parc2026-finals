@@ -1,0 +1,63 @@
+--- a/compe/t1/register.py
++++ b/compe/t1/register.py
+@@ -12 +12,4 @@
+-_CSV = _PKG_DIR / "T1_TASKS.csv"
++# ★ 並列収集(runpod_collect.sh)は collect_dpo.py を N 本同時に走らせる。全員が同じ
++#   T1_TASKS.csv を書くと互いに上書きし合い「未登録」で静かに空振りするので、
++#   PARC_T1_TASKS_CSV でプロセスごとに別ファイルへ逃がせるようにする(既定は従来どおり)。
++_CSV = Path(os.environ.get("PARC_T1_TASKS_CSV") or (_PKG_DIR / "T1_TASKS.csv"))
+@@ -15 +18,6 @@
+-_SUFFIX_RE = re.compile(r"_light_[^.]*|_table_\d+")
++# [ローカル修正] 配布時点では `_tb_\d+` が剥がせず、Background Textures の
++# 1,076タスク中463件(43%)で init_states の探索が FileNotFoundError になる。
++# 例: KITCHEN_SCENE3_..._tb_10 → ..._tb_10.pruned_init は存在せず、
++#     接尾辞を落とした ..._.pruned_init が正しい参照先。
++# Track1 母集団 2,218 タスク全件がこの修正で解決することを確認済み。
++_SUFFIX_RE = re.compile(r"_view_.*|_light_[^.]*|_table_\d+|_tb_\d+|_add_\d+|_language_\d+|_level\d+_sample\d+")
+@@ -102,0 +111,4 @@
++    # Objects Layout(`_add_*` / `_level*`)の初期状態は libero_newobj 側にフル名で 1 つだけある
++    # (LIBERO-plus の公開コード libero/libero/benchmark/__init__.py の get_task_init_states と同じ分岐)。
++    if "_add_" in fn or "_level" in fn:
++        return torch.load(os.path.join(root, "libero_newobj", task.problem_folder, fn), weights_only=False).reshape(1, -1)
+--- a/pipeline/environment.py
++++ b/pipeline/environment.py
+@@ -33 +33,6 @@
+-    txt = Path(bddl_file).read_text()
++    # LIBERO-plus のタスク名は {bddl名}_view_{...}_initstate_{N}[_noise_{N}] の合成で、
++    # 接尾辞つきの bddl は実在しない。OffScreenRenderEnv と同じく _view_ 以降を落とす。
++    p = Path(bddl_file)
++    if "_view_" in p.name:
++        p = p.with_name(p.name.split("_view_")[0] + ".bddl")
++    txt = p.read_text()
+--- a/setup.sh
++++ b/setup.sh
+@@ -27,3 +27,9 @@
+-pip install -q --timeout 120 --retries 10 \
+-    "torch==2.11.0+cpu" --index-url https://download.pytorch.org/whl/cpu \
+-    --extra-index-url https://pypi.org/simple
++# [macOS対応] +cpu ローカルバージョンの wheel は Linux/Windows のみ配布されている。
++# macOS では PyPI の同一バージョンを使う（バージョンピンは維持）。
++if [ "$(uname -s)" = "Darwin" ]; then
++    pip install -q --timeout 120 --retries 10 "torch==2.11.0"
++else
++    pip install -q --timeout 120 --retries 10 \
++        "torch==2.11.0+cpu" --index-url https://download.pytorch.org/whl/cpu \
++        --extra-index-url https://pypi.org/simple
++fi
+@@ -47,2 +53,14 @@
+-sed -i 's/torch.load(init_states_path)/torch.load(init_states_path, weights_only=False)/' \
+-    LIBERO-plus/libero/libero/benchmark/__init__.py || true
++# [macOS対応] BSD sed は -i に拡張子引数が必要で、GNU 形式だとエラーになり
++# `|| true` に飲まれてパッチが無言で未適用になる。python で置換する。
++python - <<'PY'
++from pathlib import Path
++p = Path("LIBERO-plus/libero/libero/benchmark/__init__.py")
++s = p.read_text()
++new = s.replace("torch.load(init_states_path)",
++                "torch.load(init_states_path, weights_only=False)")
++if new != s:
++    p.write_text(new)
++    print("[setup]   weights_only パッチ適用")
++else:
++    print("[setup]   weights_only パッチ: 置換対象なし（適用済み or 実装変更）")
++PY

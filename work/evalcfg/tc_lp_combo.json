@@ -1,0 +1,810 @@
+{
+"libero_spatial": [
+{
+"name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_20_view_0_0_100_2_354_initstate_121_noise_9",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_27_view_14_15_100_0_0_initstate_271_noise_46",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_34_view_0_0_100_2_352_initstate_441_noise_10",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_tb_9_view_15_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_34_view_40_15_100_0_0_initstate_253_noise_12",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_tb_22_view_41_0_100_0_0_initstate_153",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_32_view_32_15_100_0_0_initstate_223_noise_7",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_33_view_0_0_100_6_6_initstate_0_noise_50",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_36_view_61_0_100_0_0_initstate_385_noise_19",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_tb_22_view_74_0_100_0_0_initstate_0_noise_24",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_50_view_67_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_19_view_71_0_100_0_0_initstate_0_noise_36",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_tb_14_view_304_0_100_0_0_initstate_357_noise_7",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_5_view_311_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_1_view_304_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_36_view_308_15_100_0_0_initstate_107",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_light_15_view_0_0_185_0_0_initstate_299",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_light_15_view_332_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_table_7_view_0_0_182_0_0_initstate_0_noise_40",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_table_12_view_343_15_100_0_0_initstate_289_noise_15",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_21_view_24_15_100_0_0_initstate_0_noise_14",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_39_view_24_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_38_view_30_0_100_0_0_initstate_372",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_21_view_19_0_100_0_0_initstate_222_noise_19",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_table_11_view_52_15_100_0_0_initstate_0_noise_16",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_table_11_view_0_0_100_8_4_initstate_344",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_tb_18_view_0_0_140_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_light_26_view_57_15_100_0_0_initstate_0_noise_48",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_26_view_289_0_100_0_0_initstate_126_noise_39",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_table_18_view_0_0_100_350_8_initstate_196_noise_10",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_19_view_296_0_100_0_0_initstate_16",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_8_view_0_0_158_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_table_20_view_0_0_100_354_356_initstate_0_noise_19",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_light_14_view_327_15_100_0_0_initstate_138_noise_40",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_light_36_view_323_0_100_0_0_initstate_118_noise_25",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_tb_22_view_323_0_100_0_0_initstate_0_noise_3",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_tb_6_view_356_15_100_0_0_initstate_440",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_41_view_345_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_12_view_356_15_100_0_0_initstate_160_noise_19",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_5_view_357_15_100_0_0_initstate_0_noise_19",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+}
+],
+"libero_object": [
+{
+"name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_tb_20_view_1_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_tb_7_view_0_0_100_2_354_initstate_0_noise_3",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_table_13_view_2_15_100_0_0_initstate_201",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_light_20_view_9_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_tb_7_view_48_15_100_0_0_initstate_164_noise_16",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_tb_6_view_0_0_100_8_10_initstate_4_noise_30",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_light_41_view_0_0_137_0_0_initstate_0_noise_35",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_light_5_view_0_0_100_8_8_initstate_224_noise_29",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_butter_and_place_it_in_the_basket_table_3_view_314_0_100_0_0_initstate_337",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_butter_and_place_it_in_the_basket_table_27_view_314_0_100_0_0_initstate_147_noise_44",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_butter_and_place_it_in_the_basket_light_48_view_311_15_100_0_0_initstate_467",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_butter_and_place_it_in_the_basket_light_32_view_0_0_170_0_0_initstate_0_noise_1",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_light_7_view_0_0_187_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_light_18_view_0_0_100_356_352_initstate_0_noise_20",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_table_4_view_332_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_tb_20_view_331_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_table_1_view_20_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_light_37_view_22_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_table_3_view_27_15_100_0_0_initstate_432_noise_32",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_table_3_view_30_15_100_0_0_initstate_172_noise_34",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_ketchup_and_place_it_in_the_basket_light_44_view_75_15_100_0_0_initstate_115_noise_40",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_ketchup_and_place_it_in_the_basket_light_38_view_70_0_100_0_0_initstate_155",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_ketchup_and_place_it_in_the_basket_table_10_view_0_0_100_10_350_initstate_95",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_ketchup_and_place_it_in_the_basket_light_38_view_66_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_milk_and_place_it_in_the_basket_table_21_view_319_15_100_0_0_initstate_428",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_milk_and_place_it_in_the_basket_table_7_view_328_0_100_0_0_initstate_428",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_milk_and_place_it_in_the_basket_tb_8_view_321_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_milk_and_place_it_in_the_basket_light_7_view_0_0_100_354_354_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_orange_juice_and_place_it_in_the_basket_tb_13_view_0_0_100_358_350_initstate_100_noise_26",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_orange_juice_and_place_it_in_the_basket_table_2_view_352_15_100_0_0_initstate_70_noise_25",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_orange_juice_and_place_it_in_the_basket_table_3_view_356_15_100_0_0_initstate_490",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_orange_juice_and_place_it_in_the_basket_light_17_view_0_0_195_0_0_initstate_110",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_tb_15_view_0_0_127_0_0_initstate_403_noise_17",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_table_9_view_45_0_100_0_0_initstate_413_noise_35",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_tb_12_view_33_15_100_0_0_initstate_313_noise_44",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_light_15_view_36_15_100_0_0_initstate_0_noise_42",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_light_19_view_291_0_100_0_0_initstate_0_noise_17",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_table_28_view_0_0_156_0_0_initstate_106",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_tb_2_view_0_0_100_350_354_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_light_13_view_287_15_100_0_0_initstate_446",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+}
+],
+"libero_goal": [
+{
+"name": "open_the_middle_drawer_of_the_cabinet_light_2_view_0_0_100_2_8_initstate_171_noise_5",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "open_the_middle_drawer_of_the_cabinet_light_13_view_0_0_100_2_4_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "open_the_middle_drawer_of_the_cabinet_table_21_view_14_15_100_0_0_initstate_0_noise_8",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "open_the_middle_drawer_of_the_cabinet_light_4_view_0_0_100_2_4_initstate_421_noise_19",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "open_the_top_drawer_and_put_the_bowl_inside_light_40_view_0_0_100_8_2_initstate_194",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "open_the_top_drawer_and_put_the_bowl_inside_table_4_view_0_0_100_8_356_initstate_164",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "open_the_top_drawer_and_put_the_bowl_inside_light_41_view_46_15_100_0_0_initstate_0_noise_38",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "open_the_top_drawer_and_put_the_bowl_inside_light_27_view_59_0_100_0_0_initstate_264",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "push_the_plate_to_the_front_of_the_stove_table_8_view_0_0_153_0_0_initstate_426",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "push_the_plate_to_the_front_of_the_stove_table_3_view_291_15_100_0_0_initstate_386_noise_45",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "push_the_plate_to_the_front_of_the_stove_light_29_view_291_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "push_the_plate_to_the_front_of_the_stove_light_6_view_291_15_100_0_0_initstate_226",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "put_the_bowl_on_the_plate_tb_16_view_0_0_187_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "put_the_bowl_on_the_plate_light_27_view_0_0_185_0_0_initstate_329",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "put_the_bowl_on_the_plate_light_5_view_0_0_185_0_0_initstate_269_noise_7",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "put_the_bowl_on_the_plate_table_16_view_337_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "put_the_bowl_on_the_stove_table_5_view_21_15_100_0_0_initstate_0_noise_9",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "put_the_bowl_on_the_stove_table_3_view_23_0_100_0_0_initstate_282_noise_17",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "put_the_bowl_on_the_stove_light_24_view_24_15_100_0_0_initstate_312_noise_9",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "put_the_bowl_on_the_stove_table_1_view_25_0_100_0_0_initstate_422_noise_37",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "put_the_bowl_on_top_of_the_cabinet_table_9_view_0_0_100_10_350_initstate_0_noise_18",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "put_the_bowl_on_top_of_the_cabinet_table_12_view_0_0_150_0_0_initstate_65_noise_21",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "put_the_bowl_on_top_of_the_cabinet_tb_2_view_72_0_100_0_0_initstate_455",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "put_the_bowl_on_top_of_the_cabinet_light_6_view_0_0_150_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "put_the_cream_cheese_in_the_bowl_light_8_view_309_0_100_0_0_initstate_217",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "put_the_cream_cheese_in_the_bowl_tb_9_view_0_0_170_0_0_initstate_427",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "put_the_cream_cheese_in_the_bowl_table_12_view_313_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "put_the_cream_cheese_in_the_bowl_light_39_view_312_0_100_0_0_initstate_0_noise_37",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "put_the_wine_bottle_on_the_rack_light_29_view_354_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "put_the_wine_bottle_on_the_rack_light_49_view_359_15_100_0_0_initstate_20_noise_49",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "put_the_wine_bottle_on_the_rack_light_10_view_0_0_197_0_0_initstate_370",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "put_the_wine_bottle_on_the_rack_table_11_view_357_15_100_0_0_initstate_0_noise_18",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "put_the_wine_bottle_on_top_of_the_cabinet_table_1_view_40_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "put_the_wine_bottle_on_top_of_the_cabinet_light_45_view_43_0_100_0_0_initstate_423_noise_43",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "put_the_wine_bottle_on_top_of_the_cabinet_tb_22_view_0_0_128_0_0_initstate_0_noise_16",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "put_the_wine_bottle_on_top_of_the_cabinet_tb_2_view_40_15_100_0_0_initstate_293_noise_25",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "turn_on_the_stove_table_2_view_326_15_100_0_0_initstate_0_noise_39",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "turn_on_the_stove_tb_20_view_317_15_100_0_0_initstate_318",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "turn_on_the_stove_tb_18_view_0_0_171_0_0_initstate_448_noise_43",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "turn_on_the_stove_table_5_view_329_0_100_0_0_initstate_448_noise_30",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+}
+],
+"libero_10": [
+{
+"name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_12_view_36_0_100_0_0_initstate_103",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_5_view_0_0_100_6_6_initstate_73",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_12_view_0_0_100_6_356_initstate_363",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_34_view_0_0_100_6_354_initstate_173_noise_6",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_28_view_60_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_26_view_56_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_24_view_59_15_100_0_0_initstate_364",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_26_view_49_0_100_0_0_initstate_4",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_43_view_348_15_100_0_0_initstate_130_noise_25",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_20_view_0_0_198_0_0_initstate_0_noise_22",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_37_view_0_0_198_0_0_initstate_0_noise_1",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_18_view_0_0_100_358_352_initstate_340_noise_38",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_15_view_334_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_49_view_0_0_184_0_0_initstate_159",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_9_view_344_0_100_0_0_initstate_0_noise_19",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_tb_20_view_339_15_100_0_0_initstate_399",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_4_view_0_0_172_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_light_11_view_322_15_100_0_0_initstate_138_noise_38",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_6_view_324_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_28_view_320_15_100_0_0_initstate_458_noise_43",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_10_view_6_15_100_0_0_initstate_251",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_40_view_4_15_100_0_0_initstate_241_noise_39",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_44_view_8_15_100_0_0_initstate_191_noise_36",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_8_view_11_15_100_0_0_initstate_0_noise_25",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_47_view_29_0_100_0_0_initstate_252_noise_16",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_14_view_0_0_100_4_352_initstate_372_noise_17",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_11_view_28_0_100_0_0_initstate_482_noise_27",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_14_view_0_0_100_4_10_initstate_372_noise_48",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_39_view_73_0_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_22_view_0_0_100_10_356_initstate_0_noise_44",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_24_view_65_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_12_view_0_0_150_0_0_initstate_405",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_40_view_0_0_161_0_0_initstate_417",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_36_view_0_0_100_352_356_initstate_0_noise_11",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_48_view_313_15_100_0_0_initstate_497",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS"
+},
+{
+"name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_37_view_0_0_166_0_0_initstate_0_noise_9",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_11_view_294_15_100_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_2_view_0_0_159_0_0_initstate_0",
+"category": "Composite",
+"parts": "照明/背景+カメラ"
+},
+{
+"name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_30_view_298_15_100_0_0_initstate_0_noise_22",
+"category": "Composite",
+"parts": "照明/背景+カメラ+ノイズ"
+},
+{
+"name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_5_view_295_0_100_0_0_initstate_316_noise_42",
+"category": "Composite",
+"parts": "照明/背景+カメラ+RIS+ノイズ"
+}
+]
+}

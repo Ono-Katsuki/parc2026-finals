@@ -1,0 +1,149 @@
+### lr2.5e-5_expert  08/18 13:15:54
+    引数: --lr 2.5e-5 --surface expert --steps 1000 --category Robot Initial States
+★ 突き合わせられるタスクが 0。タスク表が違う可能性がある
+
+### lr2.5e-5_expert  08/18 16:43:44
+    引数: --lr 2.5e-5 --surface expert --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  75.6%   衝突  11.2%   成功時 jerk    652
+
+成功率 -4.4pt   衝突率 +0.0pt   jerk +80
+タスク単位 （勝ち 6 / 負け 12 / 引き分け 22）
+
+### lr2.5e-5_heads  08/18 19:50:24
+    引数: --lr 2.5e-5 --surface heads --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  73.1%   衝突  15.6%   成功時 jerk    759
+
+成功率 -6.9pt   衝突率 +4.4pt   jerk +187
+タスク単位 （勝ち 5 / 負け 13 / 引き分け 22）
+
+### lr1e-5_expert  08/18 23:00:05
+    引数: --lr 1e-5 --surface expert --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  74.4%   衝突  12.5%   成功時 jerk    630
+
+成功率 -5.6pt   衝突率 +1.2pt   jerk +58
+タスク単位 （勝ち 3 / 負け 9 / 引き分け 28）
+
+### lr1e-5_heads  08/19 02:06:39
+    引数: --lr 1e-5 --surface heads --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  70.6%   衝突  17.5%   成功時 jerk    731
+
+成功率 -9.4pt   衝突率 +6.2pt   jerk +159
+タスク単位 （勝ち 3 / 負け 17 / 引き分け 20）
+
+### lr5e-6_expert  08/19 05:15:10
+    引数: --lr 5e-6 --surface expert --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  76.9%   衝突  13.8%   成功時 jerk    624
+
+成功率 -3.1pt   衝突率 +2.5pt   jerk +51
+タスク単位 （勝ち 6 / 負け 9 / 引き分け 25）
+
+### lr5e-6_heads  08/19 08:20:38
+    引数: --lr 5e-6 --surface heads --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  73.8%   衝突  15.6%   成功時 jerk    709
+
+成功率 -6.2pt   衝突率 +4.4pt   jerk +137
+タスク単位 （勝ち 2 / 負け 9 / 引き分け 29）
+
+### bnd_lr2.5e-5_expert  08/19 14:26:20
+    引数: --lr 2.5e-5 --surface expert --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  77.5%   衝突  12.5%   成功時 jerk    603
+
+成功率 -2.5pt   衝突率 +1.2pt   jerk +31
+タスク単位 （勝ち 9 / 負け 12 / 引き分け 19）
+
+### bnd_lr5e-6_expert  08/19 17:32:49
+    引数: --lr 5e-6 --surface expert --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  80.6%   衝突  12.5%   成功時 jerk    646
+
+成功率 +0.6pt   衝突率 +1.2pt   jerk +73
+タスク単位 （勝ち 8 / 負け 8 / 引き分け 24）
+
+### fix_lr5e-6_1000  08/20 01:36:51
+    引数: --lr 5e-6 --surface expert --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  78.8%   衝突  13.8%   成功時 jerk    615
+
+成功率 -1.2pt   衝突率 +2.5pt   jerk +43
+タスク単位 （勝ち 9 / 負け 10 / 引き分け 21）
+
+### fix_diff45_1000  08/20 04:43:16
+    引数: --lr 5e-6 --surface expert --steps 1000 --category Robot Initial States --difficulty 4,5
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  79.4%   衝突  11.9%   成功時 jerk    618
+
+成功率 -0.6pt   衝突率 +0.6pt   jerk +46
+タスク単位 （勝ち 6 / 負け 7 / 引き分け 27）
+
+### opt_lr2.5e-5_1000  08/20 10:52:53
+    引数: --lr 2.5e-5 --surface expert --steps 1000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  76.9%   衝突  13.8%   成功時 jerk    578
+
+成功率 -3.1pt   衝突率 +2.5pt   jerk +5
+タスク単位 （勝ち 6 / 負け 11 / 引き分け 23）
+  対応差 jerk   +14.179 ± 12.577  (n=115, t=+1.1) 差なし
+  対応差 SPARC   -0.033 ± 0.023  (n=115, t=-1.4) 差なし
+
+### opt_lr2.5e-5_3000  08/20 17:53:23
+    引数: --lr 2.5e-5 --surface expert --steps 3000 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  80.6%   衝突  10.6%   成功時 jerk    578
+
+成功率 +0.6pt   衝突率 -0.6pt   jerk +5
+タスク単位 （勝ち 9 / 負け 9 / 引き分け 22）
+  対応差 jerk    +3.643 ± 11.166  (n=116, t=+0.3) 差なし
+  対応差 SPARC   -0.025 ± 0.017  (n=116, t=-1.4) 差なし
+
+### exw4_1000  08/20 20:58:46
+    引数: --lr 2.5e-5 --surface expert --steps 1000 --exec-weight 4 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  83.8%   衝突   9.4%   成功時 jerk    596
+
+成功率 +3.8pt   衝突率 -1.9pt   jerk +23
+タスク単位 （勝ち 8 / 負け 4 / 引き分け 28）
+  対応差 jerk   +25.643 ± 15.814  (n=123, t=+1.6) 差なし
+  対応差 SPARC   -0.027 ± 0.018  (n=123, t=-1.5) 差なし
+
+### exw16_1000  08/21 00:02:54
+    引数: --lr 2.5e-5 --surface expert --steps 1000 --exec-weight 16 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  82.5%   衝突  10.6%   成功時 jerk    554
+
+成功率 +2.5pt   衝突率 -0.6pt   jerk -18
+タスク単位 （勝ち 7 / 負け 6 / 引き分け 27）
+  対応差 jerk   -17.409 ± 12.466  (n=119, t=-1.4) 差なし
+  対応差 SPARC   +0.000 ± 0.017  (n=119, t=+0.0) 差なし
+
+### exw16_3000  08/21 07:00:06
+    引数: --lr 2.5e-5 --surface expert --steps 3000 --exec-weight 16 --category Robot Initial States
+突き合わせ 40 タスク（同一 seed）
+  base   160 本   成功  80.0%   衝突  11.2%   成功時 jerk    572
+  new    160 本   成功  82.5%   衝突   9.4%   成功時 jerk    585
+
+成功率 +2.5pt   衝突率 -1.9pt   jerk +13
+タスク単位 （勝ち 11 / 負け 7 / 引き分け 22）
+  対応差 jerk    +6.178 ± 11.750  (n=117, t=+0.5) 差なし
+  対応差 SPARC   -0.010 ± 0.016  (n=117, t=-0.6) 差なし
+

@@ -1,0 +1,40 @@
+# ポリシーサーバーの依存（必須、削除しないでください）
+fastapi>=0.68
+uvicorn>=0.15
+msgpack>=1.0
+numpy>=1.19
+
+# --- OpenVLA-OFT+（7B）の推論に必要 ---
+# 採点環境は Ubuntu 22.04 / Python 3.10.12。
+# ★ transformers は 4.40.1 に固定する。OFT は remote code（modeling_prismatic.py）が
+#   この世代の API に依存しており、5.x では読み込めない。
+#   現行の π₀.₅ 提出物（transformers 5.5.4 + lerobot）とは**両立しない**ので、
+#   この zip は OFT 専用。
+# ★ torch 2.13.0 は Python 3.10 用の配布が無い（手元の py3.11 venv の版をそのまま
+#   書いて ResolutionImpossible になった）。torchvision 0.26.0 は torch==2.11.0 を
+#   要求するので、π₀.₅ 提出物と同じ組み合わせに揃える（py3.10 動作確認済み）。
+torch==2.11.0
+torchvision==0.26.0
+# ★★ transformers は書かない。**fork を vendor/transformers に同梱している。**
+#   PyPI の 4.40.1 では並列デコード用の双方向注意が無く、56 個の行動トークンに
+#   因果マスクが掛かる。同一6タスクの実測で **28% → 71%** と別物になった。
+#   原典の pyproject.toml も "IMPORTANT: Use this fork for bidirectional attn" と明記。
+#   ★ 採点環境は外部通信が遮断されるので `git+https://...` は install できない。
+#     だから pip ではなく同梱する（lerobot を同梱したのと同じ理由）。
+#   版番号は fork も 4.40.1 なので、入っているかは版では判別できない。
+#     `grep -c 'Moo Jin' vendor/transformers/models/llama/modeling_llama.py` で確認する。
+#   以下は同梱 transformers が import する外部依存（pip では入らなくなるため明示）。
+tokenizers==0.19.1
+regex
+filelock
+requests
+tqdm
+packaging
+pyyaml
+timm==0.9.10
+safetensors==0.8.0
+accelerate==1.14.0
+huggingface_hub==0.23.0
+sentencepiece==0.2.2
+pillow==11.3.0
+# prismatic（action head / proprio projector）は vendor/ に同梱。pip では入れない。

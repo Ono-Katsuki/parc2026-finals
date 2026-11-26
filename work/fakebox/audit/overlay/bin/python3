@@ -1,0 +1,3 @@
+#!/bin/bash
+export PYTHONPATH=/tmp/fakebox/fakehf${PYTHONPATH:+:$PYTHONPATH}
+exec /Users/USER/dev/PARC2026_pre/venv/bin/python "$@"

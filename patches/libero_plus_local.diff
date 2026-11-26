@@ -1,0 +1,65 @@
+4976dc30028e805ff8094b55501d532c48fec182
+diff --git a/libero/libero/envs/env_wrapper.py b/libero/libero/envs/env_wrapper.py
+index be94797..3a0d7b1 100644
+--- a/libero/libero/envs/env_wrapper.py
++++ b/libero/libero/envs/env_wrapper.py
+@@ -12,20 +12,39 @@ import time
+ from io import BytesIO
+ import cv2
+ import ctypes
+-from wand.api import library as wandlibrary
+-from wand.image import Image as WandImage
+ from skimage.filters import gaussian
+ from scipy.ndimage import zoom as scizoom
+ 
+-# Tell Python about the C method
+-wandlibrary.MagickMotionBlurImage.argtypes = (ctypes.c_void_p,  # wand
+-                                              ctypes.c_double,  # radius
+-                                              ctypes.c_double,  # sigma
+-                                              ctypes.c_double)  # angle
+-
+-class MotionImage(WandImage):
+-    def motion_blur(self, radius=0.0, sigma=0.0, angle=0.0):
+-        wandlibrary.MagickMotionBlurImage(self.wand, radius, sigma, angle)
++# --- ローカル診断用の改変（衝突の切り分けのみに使う作業コピー）---------------
++# wand(ImageMagick) は motion_blur だけが使う。macOS に MagickWand が無い環境でも
++# 衝突判定の調査ができるよう、import を遅延させる。motion_blur を実際に呼ぶと
++# その時点で ImportError になる（黙って別の結果を返さない）。
++# 原本は env_wrapper.py.orig に保存してある。
++# ★ 2026-09-29: Homebrew の ImageMagick は MAGICK_HOME が無いと Wand が見つけられない。起動したシェル次第で
++#   動きぶれ(Sensor Noise の強度 1〜10)だけが失敗し、収集・再生・評価から黙って抜けていた。既定値を補う
++import os as _os
++if _os.path.isdir("/opt/homebrew/lib") and not _os.environ.get("MAGICK_HOME"):
++    _os.environ["MAGICK_HOME"] = "/opt/homebrew"
++try:
++    from wand.api import library as wandlibrary
++    from wand.image import Image as WandImage
++
++    wandlibrary.MagickMotionBlurImage.argtypes = (ctypes.c_void_p,  # wand
++                                                  ctypes.c_double,  # radius
++                                                  ctypes.c_double,  # sigma
++                                                  ctypes.c_double)  # angle
++
++    class MotionImage(WandImage):
++        def motion_blur(self, radius=0.0, sigma=0.0, angle=0.0):
++            wandlibrary.MagickMotionBlurImage(self.wand, radius, sigma, angle)
++except (ImportError, OSError) as e:
++    _WAND_ERR = str(e)      # except 節を抜けると e は消えるので文字列で残す
++
++    class MotionImage:                            # type: ignore[no-redef]
++        def __init__(self, *a, **k):
++            raise ImportError(
++                "motion_blur には ImageMagick が要る（brew install imagemagick）。"
++                f"元のエラー: {_WAND_ERR}")
+ 
+ def motion_blur(x, severity=1):
+     # c = [(10, 3), (15, 5), (15, 8), (15, 12), (20, 15)][severity - 1]
+@@ -102,7 +121,7 @@ def plasma_fractal(mapsize=256, wibbledecay=3):
+     'mapsize' must be a power of two.
+     """
+     assert (mapsize & (mapsize - 1) == 0)
+-    maparray = np.empty((mapsize, mapsize), dtype=np.float_)
++    maparray = np.empty((mapsize, mapsize), dtype=np.float64)   # NumPy 2.0 で np.float_ は削除された
+     maparray[0, 0] = 0
+     stepsize = mapsize
+     wibble = 100

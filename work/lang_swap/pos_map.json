@@ -1,0 +1,54 @@
+{
+ "put_the_bowl_on_the_plate_table_21": [
+  "plate_1",
+  "cream_cheese_1"
+ ],
+ "put_the_cream_cheese_in_the_bowl_table_13": [
+  "akita_black_bowl_1",
+  "wine_bottle_1"
+ ],
+ "put_the_wine_bottle_on_the_rack_tb_13": [
+  "wine_bottle_1",
+  "akita_black_bowl_1"
+ ],
+ "pick_up_the_alphabet_soup_and_place_it_in_the_basket_table_27": [
+  "alphabet_soup_1",
+  "salad_dressing_1"
+ ],
+ "pick_up_the_bbq_sauce_and_place_it_in_the_basket_table_17": [
+  "bbq_sauce_1",
+  "chocolate_pudding_1"
+ ],
+ "pick_up_the_butter_and_place_it_in_the_basket_table_14": [
+  "butter_1",
+  "tomato_sauce_1"
+ ],
+ "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_table_27": [
+  "chocolate_pudding_1",
+  "orange_juice_1"
+ ],
+ "pick_up_the_cream_cheese_and_place_it_in_the_basket_table_3": [
+  "cream_cheese_1",
+  "alphabet_soup_1"
+ ],
+ "pick_up_the_ketchup_and_place_it_in_the_basket_table_13": [
+  "ketchup_1",
+  "bbq_sauce_1"
+ ],
+ "pick_up_the_milk_and_place_it_in_the_basket_table_11": [
+  "milk_1",
+  "cream_cheese_1"
+ ],
+ "pick_up_the_orange_juice_and_place_it_in_the_basket_table_10": [
+  "orange_juice_1",
+  "butter_1"
+ ],
+ "pick_up_the_salad_dressing_and_place_it_in_the_basket_table_22": [
+  "salad_dressing_1",
+  "ketchup_1"
+ ],
+ "pick_up_the_tomato_sauce_and_place_it_in_the_basket_table_27": [
+  "tomato_sauce_1",
+  "milk_1"
+ ]
+}

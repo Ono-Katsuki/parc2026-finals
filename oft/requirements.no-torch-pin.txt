@@ -1,0 +1,10 @@
+# 第2案 requirements（監査 8/23 #1 対応）
+# torch==2.11.0 の pin は「予選イメージの版と偶然一致していた」だけで成立していた。
+# 本選イメージの torch 版が変わっていたら requirements.txt でなくこちらを使う
+# （torch を書かない＝システム torch をそのまま使う。README 推奨方式）。
+# ★ torchvision は processing_prismatic.py が import 必須なので、
+#   イメージに無い場合のみ版を合わせて追記する。
+# ★ huggingface_hub の pin は必須（fork 4.40.1 は hub<1.0 前提）。絶対に外さない。
+huggingface_hub==0.23.0
+tokenizers==0.19.1
+pillow==11.3.0

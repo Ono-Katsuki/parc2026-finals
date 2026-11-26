@@ -1,0 +1,12 @@
+#!/bin/bash
+FB=/tmp/fakebox; S3=$FB/s3; D=$HOME/data
+echo "$(date '+%H:%M:%S') parc-home-sync $* start pid=$$" >> $FB/push.log
+case "$1" in
+  data-push)
+    stg=$FB/s3_staging_$$; rm -rf "$stg"; mkdir -p "$stg" "$S3"
+    rsync -a --delete "$D/" "$stg/"
+    [ -n "${FAKE_PUSH_SLEEP:-}" ] && /bin/sleep "$FAKE_PUSH_SLEEP"
+    rsync -a --delete "$stg/" "$S3/"; rm -rf "$stg";;
+  data-pull) mkdir -p "$S3" "$D"; [ -n "${FAKE_PULL_SLEEP:-}" ] && /bin/sleep "$FAKE_PULL_SLEEP"; rsync -a "$S3/" "$D/";;
+esac
+echo "$(date '+%H:%M:%S') parc-home-sync $* end pid=$$" >> $FB/push.log

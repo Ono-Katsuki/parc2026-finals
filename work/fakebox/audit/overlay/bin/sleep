@@ -1,0 +1,2 @@
+#!/bin/bash
+exec /bin/sleep "${FAKE_SLEEP:-0.2}"
