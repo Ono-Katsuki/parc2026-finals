@@ -13,7 +13,8 @@ NEDO事業の一環としてAIRoA及び東京大学松尾・岩澤研究室が�
 - 取り組みの全体(記事): https://qiita.com/katsuki_ono/items/067641e761c11da76909
 - Track 3 の最終版の重み(Yubisashi-0.8B): https://huggingface.co/katsukiono/Yubisashi-0.8B
 - データ(デモとロールアウト): https://huggingface.co/datasets/katsukiono/parc2026-libero-data
-- 重みは含みません。元にした公開モデルは `THIRD_PARTY_NOTICES.md` にあります。
+- R1・R2 の OpenVLA-OFT の重み(LoRA と行動ヘッド): https://huggingface.co/katsukiono/PARC2026-OpenVLA-OFT-LoRA
+- このリポジトリには重みを含みません。元にした公開モデルは `THIRD_PARTY_NOTICES.md` にあります。
 
 ## このリポジトリの形
 
